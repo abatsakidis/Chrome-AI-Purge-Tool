@@ -1,0 +1,11 @@
+{
+    "OptimizationGuideEnabled": 0,
+    "TranslateEnabled": 0,
+    "AutofillAddressEnabled": 0,
+    "AutofillCreditCardEnabled": 0,
+    "SearchSuggestEnabled": 0,
+    "SpellcheckEnabled": 0,
+    "MetricsReportingEnabled": 0,
+    "PasswordManagerEnabled": 0,
+    "ComponentUpdatesEnabled": 0
+}
