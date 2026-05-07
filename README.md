@@ -41,7 +41,7 @@ A specialized Python utility designed to **de-bloat** Google Chrome by aggressiv
 2. Run the script:
    ```bash
    python AI_Chrome_Hacker.py
-  ```
+   ```
 3. Restart your computer to ensure all Registry changes and file locks are cleared.
 
 ## ⚙️ Configuration
